@@ -4,9 +4,9 @@
 
 > **Quiet on set.**
 
-The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) and its sequels has got into the pictures. It is running errands round a film studio's back lot: a western town, a space set, a haunted house and the soundstages. Deliver the props before the director notices.
+[![Play Tiny Tarmac 4](play-the-game.svg)](https://tiny-tarmac-4.games.trovster.com)
 
-Play it at https://tiny-tarmac-4.games.trovster.com
+The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) and its sequels has got into the pictures. It is running errands round a film studio's back lot: a western town, a space set, a haunted house and the soundstages. Deliver the props before the director notices.
 
 ## How to play
 
