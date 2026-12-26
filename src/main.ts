@@ -16,7 +16,7 @@ if ((navigator as Navigator & { standalone?: boolean }).standalone) {
 }
 
 const app = document.querySelector<HTMLDivElement>('#app')!, splash = document.getElementById('splash')
-app.innerHTML = '<canvas aria-label="Tiny Tarmac 4: the film studio from above"></canvas><div class="haze"></div>'
+app.innerHTML = '<canvas aria-label="Tiny Tarmac: Movie Studio, the film studio from above"></canvas><div class="haze"></div>'
 try {
   const game = new Game(app.querySelector('canvas')!, app)
   // ?shift=1 to 5 starts a shift straight away.
@@ -34,7 +34,7 @@ try {
   })
 } catch (error) {
   splash?.remove()
-  app.innerHTML = '<div class="boot">Tiny Tarmac 4 needs WebGL.<span>Turn on graphics acceleration and reload to drive.</span></div>'
+  app.innerHTML = '<div class="boot">Tiny Tarmac: Movie Studio needs WebGL.<span>Turn on graphics acceleration and reload to drive.</span></div>'
   console.error(error)
 }
 

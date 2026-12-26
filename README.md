@@ -1,12 +1,12 @@
-![Tiny Tarmac 4: a red truck piled with film props outside a soundstage, with the red light on](public/assets/img/og-image.jpg)
+![Tiny Tarmac: Movie Studio, a red truck piled with film props outside a soundstage, with the red light on](public/assets/img/og-image.jpg)
 
-# Tiny Tarmac 4
+# Tiny Tarmac: Movie Studio
 
 > **Quiet on set.**
 
-[![Play Tiny Tarmac 4](play-the-game.svg)](https://tiny-tarmac-4.games.trovster.com)
+[![Play Tiny Tarmac: Movie Studio](play-the-game.svg)](https://tiny-tarmac-movie.games.trovster.com)
 <br>
-[Find out more](https://games.trovster.com/tiny-tarmac-4/)
+[Find out more](https://games.trovster.com/tiny-tarmac-movie/)
 
 The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) and its sequels has got into the pictures. It is running errands round a film studio's back lot: a western town, a space set, a haunted house and the soundstages. Deliver the props before the director notices.
 
