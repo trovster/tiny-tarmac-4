@@ -85,7 +85,6 @@ await run(`(async () => {
   frames(45)
   document.body.dataset.screen = 'title'
   document.querySelectorAll('.levels, .keys, .tools, .hud, .touch-controls').forEach(el => { el.style.display = 'none' })
-  const red = document.createElement('style'); red.textContent = '.haze { opacity: 1 !important } .haze::after { opacity: 1 !important }'; document.head.append(red)
   game.pointers.root.visible = false
   game.view.height = 37; game.view.update(v, { x: 43, z: 93.5 }, 0, 0.2); game.draw()
 })()`)
