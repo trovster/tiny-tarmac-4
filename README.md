@@ -8,7 +8,7 @@
 <br>
 [Find out more](https://games.trovster.com/tiny-tarmac/movie/)
 
-The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) and its sequels has got into the pictures. It is running errands round a film studio's back lot: a western town, a space set, a haunted house and the soundstages. Deliver the props before the director notices.
+The truck from [Tiny Tarmac](https://games.trovster.com/tiny-tarmac/) and its sequels has got into the pictures. It is running errands round a film studio's back lot: a western town, a space set, a haunted house and the soundstages. Deliver the props before the director notices.
 
 ## How to play
 
